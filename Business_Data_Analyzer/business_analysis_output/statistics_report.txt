@@ -1,0 +1,6 @@
+BUSINESS DATA ANALYSIS REPORT
+=============================
+
+Category column: Stopping potential(V)
+Numerical column: Frequency(PHz)
+Total records: 5
